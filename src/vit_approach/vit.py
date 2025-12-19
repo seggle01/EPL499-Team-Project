@@ -1,15 +1,3 @@
-"""
-Vision Transformer for Protein Secondary Structure Prediction
-
-This module implements a Vision Transformer architecture for predicting
-protein secondary structures from ProtBERT embeddings. The model uses
-overlapping patch extraction, learnable positional embeddings, and
-multi-head self-attention to capture spatial relationships in protein
-embedding images.
-
-Author: Stefanos Englezou  
-Last Modified: 18/10/2025
-"""
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -206,8 +194,7 @@ class VisionTransformer(nn.Module):
         ----------
         input : torch.Tensor
             Input tensor of shape (batch_size, channels, height, width)
-            with dtype torch.float32. Typically channels=1 for grayscale
-            protein embedding images.
+            with dtype torch.float32.
         mask : torch.Tensor, optional
             Attention mask for transformer layers. Shape and dtype depend
             on the attention implementation.
