@@ -97,14 +97,19 @@ The system extracts **four main categories** of features from Twitter text:
 
 ### Model Performance
 
-| Metric | Score |
-|--------|-------|
-| **Cross-Validation F1-Macro** | 0.8187 |
-| **Test Accuracy** | *[Add from your results]* |
-| **Precision (Negative)** | *[Add from your results]* |
-| **Precision (Positive)** | *[Add from your results]* |
-| **Recall (Negative)** | *[Add from your results]* |
-| **Recall (Positive)** | *[Add from your results]* |
+| Metric                    | Score           | Note / Support                          |
+| ------------------------- | --------------- | --------------------------------------- |
+| Cross-Validation F1-Macro | 0.8187          | Optuna 3-fold cross-validation          |
+| Test Accuracy             | 87.41% (0.8741) | 5,548 / 6,347 correct                   |
+| Precision (Negative)      | 0.88 (88%)      | Support: 3,972 samples                  |
+| Precision (Positive)      | 0.87 (87%)      | Support: 2,375 samples                  |
+| Recall (Negative)         | 0.93 (93%)      | High negative sensitivity               |
+| Recall (Positive)         | 0.78 (78%)      | Lower recall on positive tweets         |
+| F1-Score (Negative)       | 0.90            | Harmonic mean of class 0                |
+| F1-Score (Positive)       | 0.82            | Harmonic mean of class 1                |
+| Macro Average F1          | 0.86            | Unweighted average across classes       |
+| Weighted Average F1       | 0.87            | Weighted by class balance (6,347 total) |
+| Total Misclassified       | 799 / 6,347     | 12.59% error rate                       |
 
 ### Top 25 Most Important Features
 
